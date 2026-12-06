@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "name": "standard",
+  "settings": {
+    "unet": "moodyKrea2Mix_v70BF16.safetensors",
+    "workflow_variant": "one_pass",
+    "clip": "qwen3vl_4b_bf16.safetensors",
+    "clip_type": "krea2",
+    "vae": "qwen_image_vae.safetensors",
+    "unet_weight_dtype": "default",
+    "width": 1024,
+    "height": 1536,
+    "steps": 8,
+    "cfg": 1.0,
+    "sampler_name": "euler_ancestral",
+    "scheduler": "beta",
+    "denoise": 1.0,
+    "filename_prefix": "Krea2_MoodyV7"
+  },
+  "loras": []
+}

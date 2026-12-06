@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "default": "moody",
+  "checkpoints": {
+    "moody": {
+      "file": "moodyKrea2Mix_v70BF16.safetensors",
+      "filename_prefix": "Krea2_MoodyV7"
+    },
+    "cutie": {
+      "file": "moodyCutieMixKrea2_v40BF16.safetensors",
+      "filename_prefix": "Krea2_CutieV4"
+    }
+  }
+}

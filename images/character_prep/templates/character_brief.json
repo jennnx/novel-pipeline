@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "character_name": "Character A",
+  "trigger": "character_unique_trigger",
+  "adult_age": 22,
+  "appearance": {
+    "face": "TODO: describe Character A's face shape, eyes, nose, lips, and brows",
+    "hair": "TODO: describe Character A's hair color, length, texture, and usual style",
+    "skin": "TODO: describe Character A's skin tone and natural texture",
+    "body": "TODO: describe Character A's height, build, and body proportions",
+    "distinctive_marks": "TODO: describe any moles, freckles, scars, or other fixed marks"
+  },
+  "rendering": "photorealistic, natural skin texture, realistic anatomy, believable fabric",
+  "axes": {
+    "framings": [
+      "thigh-up front three-quarter portrait",
+      "thigh-up portrait facing the camera",
+      "thigh-up left three-quarter portrait",
+      "thigh-up right three-quarter portrait"
+    ],
+    "poses": [
+      "standing at ease with both hands visible",
+      "standing with one shoulder turned slightly toward the camera",
+      "standing square to the camera",
+      "turning her torso slightly to the left",
+      "turning her torso slightly to the right",
+      "arms relaxed at her sides",
+      "leaning lightly against a wall",
+      "hands resting naturally near her hips",
+      "straight relaxed posture"
+    ],
+    "expressions": [
+      "calm neutral expression",
+      "small natural smile",
+      "serious focused expression",
+      "relaxed candid expression"
+    ],
+    "cameras": [
+      "candid full-frame digital photo with a 50mm lens",
+      "clean studio photograph with an 85mm lens",
+      "natural phone-camera photograph"
+    ],
+    "lighting": [
+      "soft overcast daylight",
+      "bright indirect window light",
+      "plain studio softbox lighting",
+      "soft shaded outdoor light"
+    ],
+    "settings": [
+      "against a plain light-gray wall",
+      "in a simple daylight photo studio",
+      "against a plain warm-white wall",
+      "beside a large window with an uncluttered wall"
+    ],
+    "wardrobes": [
+      {
+        "key": "casting",
+        "text": "a simple beige camisole and a plain white skirt",
+        "weight": 1
+      }
+    ]
+  }
+}

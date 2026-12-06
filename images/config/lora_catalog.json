@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "loras": {
+    "character-a": {
+      "file": "character-a-v1/character-a-v1-step00001400.safetensors",
+      "strength": 0.9,
+      "triggers": [
+        "character-a character"
+      ],
+      "notes": "Placeholder entry. The real catalog listed one identity LoRA per recurring character plus body and pose LoRAs; those entries are not included."
+    },
+    "example-slider": {
+      "file": "example_slider_krea2.safetensors",
+      "strength": -2.0,
+      "notes": "Placeholder entry showing a slider LoRA with a signed default strength."
+    }
+  }
+}
